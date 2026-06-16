@@ -13,7 +13,6 @@ export default function MobileAppSection() {
     >
       <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-2">
-          {/* Content */}
           <div className="max-w-xl">
             <h2
               id="mobile-app-heading"
@@ -47,8 +46,6 @@ export default function MobileAppSection() {
                     <p className="text-lg font-semibold">Google Play</p>
                   </div>
                 </a>
-
-                {/* App Store */}
                 <a
                   href="#"
                   aria-label="Download from Apple App Store"
@@ -64,8 +61,6 @@ export default function MobileAppSection() {
               </div>
             </div>
           </div>
-
-          {/* Image */}
           <div className="flex justify-center lg:justify-end">
             <Image
               src="/images/get_mobile_image.png"
