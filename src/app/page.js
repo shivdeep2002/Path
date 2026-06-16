@@ -18,8 +18,10 @@ import {
 export const metadata = {
   title:
     "PATH IAS Academy | Best UPSC Online Coaching & IAS Preparation",
+
   description:
     "Join PATH IAS Academy for UPSC Foundation Courses, Test Series, Mentorship, Interview Guidance and Complete IAS Preparation.",
+
   keywords: [
     "UPSC Coaching",
     "IAS Preparation",
