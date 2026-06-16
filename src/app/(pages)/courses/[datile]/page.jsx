@@ -81,11 +81,16 @@ export default async function CourseDetails({ params }) {
               {course.description}
             </p>
           </div>
-
-          {/* Price Tag with Responsive Margins */}
-          <p className="text-xl sm:text-2xl font-semibold text-gray-900 mt-4 md:mt-6">
-            ₹ {course.price?.toLocaleString('en-IN')}
-          </p>
+          <div className="flex items-center  gap-2 mt-3">
+            <span className="text-xl sm:text-2xl font-semibold text-gray-900 ">
+              ₹ {course.price?.toLocaleString('en-IN')}
+            </span>
+            {course.oldPrice && (
+              <span className="text-gray-500 text-sm line-through">
+                ₹{course.oldPrice}
+              </span>
+            )}
+          </div>
 
           {/* Sub-details (Slug / Category info) */}
           <div className="mt-6 pt-6 border-t border-gray-200">
