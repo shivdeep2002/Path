@@ -7,16 +7,13 @@ import CTASection from '@/components/CTASection';
 import MobileAppSection from '@/components/MobileAppSection';
 import FAQSection from '@/components/FAQSection';
 
-// Icons
 import { FaArrowRight, FaCalendarDays } from "react-icons/fa6";
 
-// JSON Data
 import upscCourses from "@/app/data/Upsc_card.json";
 import CGPSCCourses from "@/app/data/CGPSC.json";
 import OtherCourses from "@/app/data/OtherCourse.json";
 import faqs from "@/app/data/CourseFaq.json";
 
-// 1. SEO Metadata (Next.js App Router ke liye best hai)
 export const metadata = {
   title: 'Best UPSC & CGPSC Coaching | PATH IAS Academy',
   description: 'Join PATH IAS Academy for comprehensive UPSC, CGPSC, and other civil services exam preparation with expert guidance, toppers choices, and proven success tracks.',
