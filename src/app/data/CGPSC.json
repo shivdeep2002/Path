@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Undergraduate Program",
+    "image": "/images/cgpsc_card_image/image_1.png",
+    "duration": "3 year",
+    "mode": "Physical + Live + Live Recorded",
+    "language": "English / Hindi", 
+    "oldPrice": 25000,
+    "price": 0,
+    "slug": "undergraduate-program",
+    "description": "A dedicated 3-year foundational pathway designed for college students aiming for CGPSC success. This course systematically covers the complete Prelims and Mains syllabus, with a special emphasis on Chhattisgarh history, geography, administration, and tribal culture alongside standard subjects."
+  },
+  {
+    "id": 2,
+    "title": "Integrated Program",
+    "image": "/images/cgpsc_card_image/image_2.png",
+    "duration": "3 year",
+    "mode": "Physical + Live + Live Recorded",
+    "language": "English / Hindi",
+    "oldPrice": 15000,
+    "price": 0,
+    "slug": "integrated-program",
+    "description": "An all-inclusive preparation program that seamlessly bridges the gap between CGPSC Prelims and Mains. It offers intensive answer-writing practice, thorough conceptual clarity on core papers, and regular dynamic current affairs tracking relevant to state public service exams."
+  },
+  {
+    "id": 3,
+    "title": "Mentoring Program",
+    "image": "/images/cgpsc_card_image/image_3.png",
+    "duration": "3 year",
+    "mode": "Physical + Live + Live Recorded",
+    "language": "English / Hindi",
+    "oldPrice": 10000,
+    "price": 0,
+    "slug": "mentoring-program",
+    "description": "Get direct, one-on-one strategic alignment from expert educators who understand the exact pulse of the CGPSC exam pattern. This program includes personalized study planners, weak-area diagnostic checks, performance monitoring, and targeted strategy sessions to maximize your score."
+  }
+]

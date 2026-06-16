@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "question": "Which is the best course for UPSC?",
+    "answer": "The best course depends on your specific background and preparation level. We offer Foundation, Advanced, Mentorship, and Test Series programs designed for different stages of UPSC preparation."
+  },
+  {
+    "id": 2,
+    "question": "What is the difference between 1-year and 2-year foundation?",
+    "answer": "The 1-year foundation course is an intensive program suitable for aspirants with some prior knowledge, while the 2-year foundation course is designed for beginners and provides more comprehensive coverage with additional practice and revision time."
+  },
+  {
+    "id": 3,
+    "question": "Is mentoring included in all courses?",
+    "answer": "Basic guidance is included in all courses. However, dedicated one-on-one mentoring, personalized strategy sessions, and performance tracking are generally available in premium and mentorship programs."
+  },
+  {
+    "id": 4,
+    "question": "What is a one-year foundation course?",
+    "answer": "A one-year foundation course is a structured UPSC preparation program that covers the complete Prelims and Mains syllabus, current affairs, answer writing practice, and regular assessments within a 12-month timeline."
+  }
+]

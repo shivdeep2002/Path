@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "UPSC Undergraduate Program",
+    "image": "/images/upsc_card_image/image_1.png",
+    "duration": "3 years",
+    "mode": "Physical",
+    "language": "Live Recorded",
+    "oldPrice": 35000,
+    "price": 25000,
+    "slug": "upsc-undergraduate-program",
+    "description": "A comprehensive 3-year integrated program tailored specifically for undergraduate students. Build a rock-solid foundation for civil services from scratch, covering the complete UPSC syllabus alongside academic graduation with regular mentoring and answer writing sessions."
+  },
+  {
+    "id": 2,
+    "title": "UPSC Foundation",
+    "image": "/images/upsc_card_image/image_2.png",
+    "duration": "3 years",
+    "mode": "Physical",
+    "language": "Live Recorded",
+    "oldPrice": 15000,
+    "price": 0,
+    "slug": "upsc-foundation",
+    "description": "The ultimate starting point for serious IAS aspirants. This structured foundation course focuses on fundamental clarity across NCERTs and standard core subjects, ensuring a seamless transition into advanced dynamic topics for both Prelims and Mains."
+  },
+  {
+    "id": 3,
+    "title": "UPSC Pre & Mains Test Series",
+    "image": "/images/upsc_card_image/image_3.png",
+    "duration": "3 years",
+    "mode": "Physical",
+    "language": "Live Recorded",
+    "oldPrice": 12000,
+    "price": 0,
+    "slug": "upsc-pre-mains-test-series",
+    "description": "Sharpen your exam-taking strategy with our rigorously framed Test Series. Features high-yield simulated tests for Prelims (GS & CSAT) and in-depth, expert-evaluated Mains mock exams with personalized feedback to boost your final score."
+  },
+  {
+    "id": 4,
+    "title": "UPSC Interview Guidance",
+    "image": "/images/upsc_card_image/image_4.png",
+    "duration": "3 years",
+    "mode": "Physical",
+    "language": "Live Recorded",
+    "oldPrice": 35000,
+    "price": 25000,
+    "slug": "upsc-interview-guidance",
+    "description": "Fine-tune your personality and communication skills for the final stage. This program includes intensive DAF (Detailed Application Form) analysis, current affairs briefings, and mock interview sessions chaired by retired bureaucrats and seasoned mentors."
+  },
+  {
+    "id": 5,
+    "title": "UPSC Mentoring Program",
+    "image": "/images/upsc_card_image/image_5.png",
+    "duration": "3 years",
+    "mode": "Physical",
+    "language": "Live Recorded",
+    "oldPrice": 40000,
+    "price": 25000,
+    "slug": "upsc-mentoring-program",
+    "description": "Accelerate your preparation with one-on-one professional guidance. Stay on track with curated daily schedules, personalized performance mapping, strategic doubt-clearing sessions, and constant psychological motivation from experienced educators."
+  },
+  {
+    "id": 6,
+    "title": "Integrated Study Material",
+    "image": "/images/upsc_card_image/image_6.png",
+    "duration": "3 years",
+    "mode": "Physical",
+    "language": "Live Recorded",
+    "oldPrice": 30000,
+    "price": 25000,
+    "slug": "integrated-study-material",
+    "description": "Gain access to precision-engineered UPSC study material compiled by experts. This comprehensive set features structured theory notes, micro-analysis of current topics, and mind-maps that synthesize complex historical and contemporary data for quick revision."
+  }
+]

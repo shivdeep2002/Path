@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "ACF (Assistant Conservator of Forests)",
+    "image": "/images/other_card_image/image_1.png",
+    "duration": "3 year",
+    "mode": "Physical + Live + Live Recorded",
+    "language": "English / Hindi",
+    "oldPrice": 15000,
+    "price": 0,
+    "slug": "acf-assistant-conservator-of-forests",
+    "description": "A specialized targeted program for the Assistant Conservator of Forests (ACF) examination. This course covers the extensive syllabus including Forestry, Environment, General Science, and Agriculture modules along with regular state-specific Aptitude and GS test series."
+  },
+  {
+    "id": 2,
+    "title": "Other Course 1",
+    "image": "/images/other_card_image/image_2.png",
+    "duration": "3 year",
+    "mode": "Physical + Live + Live Recorded",
+    "language": "English / Hindi",
+    "oldPrice": 2000,
+    "price": 0,
+    "slug": "other-course-1",
+    "description": "A comprehensive multi-exam preparation module focusing on core aptitude, general studies, and reasoning concepts. Designed to build strong fundamentals for various state-level allied services and competitive technical/non-technical examinations."
+  }
+]
